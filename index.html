@@ -13,7 +13,11 @@
     <header class="header">
       <div class="status-label">CS Student @ GGSIPU</div>
       <h1 class="name fade-in">Jaskaran Singh</h1>
-      <p class="bio fade-in">Final-year Computer Science student with a keen interest in Cybersecurity and Robotics. Passionate about building secure systems and autonomous robots.<br>Currently working on <span id="typing-text"></span></p>
+      <p class="bio fade-in">
+        Final-year Computer Science student with a keen interest in Cybersecurity and Robotics.
+        Passionate about building secure systems and autonomous robots.<br>
+        Currently working on <span id="typing-text"></span>
+      </p>
     </header>
 
     <section class="section">
@@ -40,7 +44,9 @@
       <div class="projects">
         <div class="project-card fade-in" style="animation-delay: 0.2s;">
           <h3 class="project-title">Custom IDS</h3>
-          <p class="project-desc">Developed an Intrusion Detection System using machine learning for real-time network threat detection</p>
+          <p class="project-desc">
+            Developed an Intrusion Detection System using machine learning for real-time network threat detection
+          </p>
           <div class="tag-list">
             <span class="tag">Python</span>
             <span class="tag">Machine Learning</span>
@@ -50,7 +56,9 @@
 
         <div class="project-card fade-in" style="animation-delay: 0.3s;">
           <h3 class="project-title">RAG QA App</h3>
-          <p class="project-desc">Built a question-answering system with OCR capabilities using Retrieval Augmented Generation</p>
+          <p class="project-desc">
+            Built a question-answering system with OCR capabilities using Retrieval Augmented Generation
+          </p>
           <div class="tag-list">
             <span class="tag">Python</span>
             <span class="tag">LangChain</span>
@@ -61,9 +69,31 @@
       </div>
     </section>
 
+    <!-- WORK EXPERIENCE -->
     <section class="section">
       <h2 class="section-title">Work Experience</h2>
+
+      <!-- SPL00T -->
       <div class="work-experience fade-in" style="animation-delay: 0.4s;">
+        <h3 class="job-title">Founder’s Office Intern (Applied AI & Automation)</h3>
+        <p class="company-date">Sploot | September 2024 - November 2024</p>
+
+        <div class="job-responsibility">
+          Designed and deployed automation pipelines across Ops, Support, and Partner workflows to reduce manual intervention.
+        </div>
+        <div class="job-responsibility">
+          Reduced overall support resolution time by 48% over 3 months, including a 53% reduction in partner ticket resolution and bringing customer turnaround from 12+ days to ~20 hours.
+        </div>
+        <div class="job-responsibility">
+          Built a Python-based AI ticket response scoring system using semantic embeddings and vector similarity to quantify response quality.
+        </div>
+        <div class="job-responsibility">
+          Improved support response quality scores by 45% by converting unstructured support conversations into measurable performance signals.
+        </div>
+      </div>
+
+      <!-- INNOVATIVE DESIGNS -->
+      <div class="work-experience fade-in" style="animation-delay: 0.45s;">
         <h3 class="job-title">Networking and Systems Design Intern</h3>
         <p class="company-date">Innovative Designs | April 2024 - September 2024</p>
 
@@ -90,53 +120,41 @@
 
   <div class="social-links">
     <a href="https://github.com/zuxarido" class="social-link fade-in" target="_blank" rel="noopener noreferrer" style="animation-delay: 0.9s;">
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
-      </svg>
       GitHub
     </a>
     <a href="https://x.com/jaskaransngh" class="social-link fade-in" target="_blank" rel="noopener noreferrer" style="animation-delay: 1s;">
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"></path>
-      </svg>
       Twitter
     </a>
   </div>
 
   <script>
-    
     document.addEventListener('DOMContentLoaded', function() {
       const typingElement = document.getElementById('typing-text');
-      const texts = ['RAG', 'IoT Devices', 'Reinforcement Learning', 'Statistical Modelling ', 'Log analysis and Threat Intelligence' ];
+      const texts = ['RAG', 'IoT Devices', 'Reinforcement Learning', 'Statistical Modelling ', 'Log analysis and Threat Intelligence'];
       let textIndex = 0;
       let charIndex = 0;
       let isDeleting = false;
-      let typingDelay = 150; 
-      let deletingDelay = 75; 
-      let newTextDelay = 2000; 
+      let typingDelay = 150;
+      let deletingDelay = 75;
+      let newTextDelay = 2000;
 
       function type() {
         const currentText = texts[textIndex];
 
         if (isDeleting) {
-          
           typingElement.textContent = currentText.substring(0, charIndex - 1);
           charIndex--;
           typingDelay = deletingDelay;
         } else {
-          
           typingElement.textContent = currentText.substring(0, charIndex + 1);
           charIndex++;
           typingDelay = 150;
         }
 
-        
         if (!isDeleting && charIndex === currentText.length) {
-          
           typingDelay = newTextDelay;
           isDeleting = true;
         } else if (isDeleting && charIndex === 0) {
-          
           isDeleting = false;
           textIndex = (textIndex + 1) % texts.length;
         }
@@ -144,19 +162,7 @@
         setTimeout(type, typingDelay);
       }
 
-      
       setTimeout(type, newTextDelay);
-
-      setInterval(function() {
-        const randomTech = Math.floor(Math.random() * document.querySelectorAll('.tech-item').length);
-        const techItems = document.querySelectorAll('.tech-item');
-        if(techItems[randomTech]) {
-          techItems[randomTech].style.borderRight = '2px solid var(--accent-color)';
-          setTimeout(function() {
-            techItems[randomTech].style.borderRight = 'none';
-          }, 500);
-        }
-      }, 2000);
     });
   </script>
 </body>
