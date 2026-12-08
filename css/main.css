@@ -136,6 +136,23 @@ nav {
     max-width: 600px;
 }
 
+.hero-description a, .contact-line a {
+    color: #ccc;
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+}
+
+.hero-description a:hover, .contact-line a:hover {
+    color: #fff;
+}
+
+.contact-line {
+    display: inline-block;
+    margin-top: 0.75rem;
+    font-size: 0.9rem;
+    color: #888;
+}
+
 .ascii-planet {
     width: 80px;
     height: 80px;
@@ -363,6 +380,40 @@ nav {
     color: #666;
     font-size: 0.85rem;
     margin-top: 1rem;
+}
+
+.skills-list, .education-block {
+    max-width: 1000px;
+    color: #ccc;
+}
+
+.skills-list p, .education-block p {
+    margin-bottom: 0.85rem;
+    line-height: 1.7;
+}
+
+.skills-list strong, .education-block strong {
+    color: #fff;
+    font-weight: 500;
+}
+
+.achievement-list {
+    list-style: none;
+    margin-top: 1.5rem;
+}
+
+.achievement-list li {
+    color: #ccc;
+    margin-bottom: 0.8rem;
+    padding-left: 1.2rem;
+    position: relative;
+}
+
+.achievement-list li::before {
+    content: "—";
+    position: absolute;
+    left: 0;
+    color: #666;
 }
 
 /* ============================= */
