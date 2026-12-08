@@ -16,6 +16,8 @@ body {
     overflow-x: hidden;
     position: relative;
     min-width: 0;
+    display: flex;
+    flex-direction: column;
 }
 
 
@@ -35,6 +37,7 @@ nav {
     backdrop-filter: blur(10px);
     z-index: 100;
     gap: 1.5rem;
+    order: 1;
 }
 
 .logo {
@@ -106,6 +109,7 @@ nav {
     margin: 0 auto;
     position: relative;
     z-index: 10;
+    order: 2;
 }
 
 .hero h1 {
@@ -134,23 +138,6 @@ nav {
     color: #aaa;
     font-size: 1.1rem;
     max-width: 600px;
-}
-
-.hero-description a, .contact-line a {
-    color: #ccc;
-    text-decoration: underline;
-    text-underline-offset: 0.2em;
-}
-
-.hero-description a:hover, .contact-line a:hover {
-    color: #fff;
-}
-
-.contact-line {
-    display: inline-block;
-    margin-top: 0.75rem;
-    font-size: 0.9rem;
-    color: #888;
 }
 
 .ascii-planet {
@@ -234,6 +221,26 @@ nav {
     margin: 0 auto;
     position: relative;
     z-index: 10;
+}
+
+.projects-section {
+    order: 3;
+}
+
+#writing {
+    order: 4;
+}
+
+#experience {
+    order: 5;
+}
+
+#education {
+    order: 6;
+}
+
+body > script {
+    order: 99;
 }
 
 .section-title {
@@ -382,17 +389,17 @@ nav {
     margin-top: 1rem;
 }
 
-.skills-list, .education-block {
+.education-block {
     max-width: 1000px;
     color: #ccc;
 }
 
-.skills-list p, .education-block p {
+.education-block p {
     margin-bottom: 0.85rem;
     line-height: 1.7;
 }
 
-.skills-list strong, .education-block strong {
+.education-block strong {
     color: #fff;
     font-weight: 500;
 }
