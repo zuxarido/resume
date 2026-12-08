@@ -15,6 +15,7 @@ body {
     line-height: 1.6;
     overflow-x: hidden;
     position: relative;
+    min-width: 0;
 }
 
 
@@ -33,6 +34,7 @@ nav {
     background-color: rgba(0, 0, 0, 0.95);
     backdrop-filter: blur(10px);
     z-index: 100;
+    gap: 1.5rem;
 }
 
 .logo {
@@ -47,6 +49,7 @@ nav {
     display: flex;
     gap: 2.5rem;
     list-style: none;
+    flex-wrap: wrap;
 }
 
 .nav-links li {
@@ -88,6 +91,11 @@ nav {
     width: 100%;
 }
 
+.nav-links a:focus-visible {
+    outline: 1px solid #fff;
+    outline-offset: 5px;
+}
+
 /* ============================= */
 /* Hero Section                  */
 /* ============================= */
@@ -95,12 +103,13 @@ nav {
 .hero {
     padding: 6rem 3rem 4rem;
     max-width: 1400px;
+    margin: 0 auto;
     position: relative;
     z-index: 10;
 }
 
 .hero h1 {
-    font-size: 4rem;
+    font-size: clamp(2.5rem, 6vw, 4rem);
     font-weight: 400;
     line-height: 1.2;
     margin-bottom: 1.5rem;
@@ -118,6 +127,7 @@ nav {
     opacity: 0;
     animation: fadeInUp 1s ease forwards;
     animation-delay: 0.6s;
+    max-width: 900px;
 }
 
 .hero-description p {
@@ -160,6 +170,7 @@ nav {
 .experience-section, .projects-section, .writing-section {
     padding: 4rem 3rem;
     max-width: 1400px;
+    margin: 0 auto;
     position: relative;
     z-index: 10;
 }
@@ -196,10 +207,12 @@ nav {
     align-items: flex-start;
     gap: 2rem;
     margin-bottom: 1.5rem;
+    min-width: 0;
 }
 
 .job-content, .project-content {
     flex: 1;
+    min-width: 0;
 }
 
 .job-title, .project-title {
@@ -349,6 +362,7 @@ nav {
 
     .nav-links {
         gap: 1.5rem;
+        row-gap: 0.75rem;
     }
 
     .hero {
