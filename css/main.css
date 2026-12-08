@@ -106,6 +106,13 @@ nav {
     margin: 0 auto;
     position: relative;
     z-index: 10;
+    min-height: 390px;
+    overflow: hidden;
+}
+
+.hero h1, .hero-description {
+    position: relative;
+    z-index: 2;
 }
 
 .hero h1 {
@@ -147,6 +154,64 @@ nav {
     flex-shrink: 0;
     animation: rotate360 20s linear infinite;
     text-shadow: 0 0 5px rgba(136, 136, 136, 0.5);
+}
+
+.ascii-sky {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 1;
+    opacity: 0.72;
+}
+
+.ascii-drifter, .ascii-orbit-trail {
+    position: absolute;
+    margin: 0;
+    font-family: 'Courier New', monospace;
+    white-space: pre;
+    color: #777;
+    text-shadow: 0 0 8px rgba(136, 136, 136, 0.35);
+}
+
+.ascii-drifter {
+    animation: drift 12s ease-in-out infinite alternate, rotate360 34s linear infinite;
+}
+
+.drifter-one {
+    top: 2rem;
+    right: 10%;
+    font-size: 5px;
+    line-height: 5px;
+    animation-delay: -3s;
+}
+
+.drifter-two {
+    top: 14rem;
+    right: 38%;
+    font-size: 4px;
+    line-height: 4px;
+    animation-duration: 18s, 42s;
+    animation-delay: -8s;
+}
+
+.ascii-orbit-trail {
+    font-size: 5px;
+    line-height: 5px;
+    letter-spacing: 0.4rem;
+    opacity: 0.55;
+}
+
+.trail-one {
+    top: 7rem;
+    right: 3%;
+    transform: rotate(-12deg);
+}
+
+.trail-two {
+    top: 18rem;
+    left: 18%;
+    transform: rotate(8deg);
 }
 
 .job-planet {
@@ -451,6 +516,7 @@ nav {
 
     .hero {
         padding: 3rem 1.5rem;
+        min-height: 340px;
     }
 
     .hero h1 {
@@ -475,6 +541,22 @@ nav {
     }
 
     .job-planet {
+        display: none;
+    }
+
+    .ascii-sky {
+        opacity: 0.35;
+    }
+
+    .drifter-one {
+        right: 3%;
+    }
+
+    .drifter-two {
+        right: 8%;
+    }
+
+    .ascii-orbit-trail {
         display: none;
     }
 
