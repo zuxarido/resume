@@ -16,8 +16,6 @@ body {
     overflow-x: hidden;
     position: relative;
     min-width: 0;
-    display: flex;
-    flex-direction: column;
 }
 
 
@@ -37,7 +35,6 @@ nav {
     backdrop-filter: blur(10px);
     z-index: 100;
     gap: 1.5rem;
-    order: 1;
 }
 
 .logo {
@@ -109,7 +106,6 @@ nav {
     margin: 0 auto;
     position: relative;
     z-index: 10;
-    order: 2;
 }
 
 .hero h1 {
@@ -221,26 +217,6 @@ nav {
     margin: 0 auto;
     position: relative;
     z-index: 10;
-}
-
-.projects-section {
-    order: 3;
-}
-
-#writing {
-    order: 4;
-}
-
-#experience {
-    order: 5;
-}
-
-#education {
-    order: 6;
-}
-
-body > script {
-    order: 99;
 }
 
 .section-title {
